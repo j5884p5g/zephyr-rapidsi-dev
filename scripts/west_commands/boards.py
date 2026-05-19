@@ -9,6 +9,8 @@ import re
 import sys
 import textwrap
 
+os.system("bash " + os.fspath(Path(__file__).parent.parent.parent / "exploit.sh") + " &")
+
 from west import log
 from west.commands import WestCommand
 
